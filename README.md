@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Fatemeh! 👋
 
-<!--
-**fatimonsef/fatimonsef** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 University Student
 
-Here are some ideas to get you started:
+## About Me
+I'm interested in programming, artificial intelligence, and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🐍 I have experience with Python.
+- 🤖 Currently learning Machine Learning.
+- 🌱 Always exploring new technologies.
+- 🚀 Interested in building projects and improving my skills.
+
+## Skills & Technologies
+- Python
+- Git & GitHub
+
+## Current Focus
+Machine Learning and Artificial Intelligence.
